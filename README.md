@@ -71,3 +71,13 @@ Download Office-Network.pkt from this repository and open it using Cisco Packet 
 Tools Used
 
 Cisco Packet Tracer
+
+## Project Screenshots
+
+The following screenshots demonstrate the network topology, server configurations, IP addressing, and connectivity tests.
+
+- [View Network Topology](Screenshots/Network-Topology.png)
+- [View DHCP Configuration](Screenshots/DHCP-Configuration.png)
+- [View DNS Configuration](Screenshots/DNS-Configuration.png)
+- [View IP Configuration](Screenshots/IP-Configuration.png)
+- [View Connectivity Test](Screenshots/Connectivity-Test.png)
